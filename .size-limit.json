@@ -1,0 +1,6 @@
+[
+  { "name": "useLocalStorage", "path": "dist/index.js", "import": "{ useLocalStorage }", "limit": "800 B", "ignore": ["react"] },
+  { "name": "useDebounce", "path": "dist/index.js", "import": "{ useDebounce }", "limit": "300 B", "ignore": ["react"] },
+  { "name": "useDebouncedCallback", "path": "dist/index.js", "import": "{ useDebouncedCallback }", "limit": "500 B", "ignore": ["react"] },
+  { "name": "useOnlineStatus", "path": "dist/index.js", "import": "{ useOnlineStatus }", "limit": "300 B", "ignore": ["react"] }
+]
