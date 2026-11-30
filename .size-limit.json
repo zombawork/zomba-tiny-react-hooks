@@ -2,5 +2,9 @@
   { "name": "useLocalStorage", "path": "dist/index.js", "import": "{ useLocalStorage }", "limit": "800 B", "ignore": ["react"] },
   { "name": "useDebounce", "path": "dist/index.js", "import": "{ useDebounce }", "limit": "300 B", "ignore": ["react"] },
   { "name": "useDebouncedCallback", "path": "dist/index.js", "import": "{ useDebouncedCallback }", "limit": "500 B", "ignore": ["react"] },
-  { "name": "useOnlineStatus", "path": "dist/index.js", "import": "{ useOnlineStatus }", "limit": "300 B", "ignore": ["react"] }
+  { "name": "useOnlineStatus", "path": "dist/index.js", "import": "{ useOnlineStatus }", "limit": "300 B", "ignore": ["react"] },
+  { "name": "useMediaQuery", "path": "dist/index.js", "import": "{ useMediaQuery }", "limit": "400 B", "ignore": ["react"] },
+  { "name": "useClipboard", "path": "dist/index.js", "import": "{ useClipboard }", "limit": "500 B", "ignore": ["react"] },
+  { "name": "useEventListener", "path": "dist/index.js", "import": "{ useEventListener }", "limit": "400 B", "ignore": ["react"] },
+  { "name": "usePrevious", "path": "dist/index.js", "import": "{ usePrevious }", "limit": "200 B", "ignore": ["react"] }
 ]

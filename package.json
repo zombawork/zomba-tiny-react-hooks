@@ -1,16 +1,23 @@
 {
   "name": "zomba-tiny-react-hooks",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Tiny, SSR-safe, tree-shakeable React hooks. Zero dependencies.",
   "author": "Zomba Work",
   "keywords": [
     "react",
     "hooks",
+    "react-hooks",
     "typescript",
     "ssr",
+    "tree-shakeable",
+    "zero-dependencies",
     "useLocalStorage",
     "useDebounce",
-    "useOnlineStatus"
+    "useOnlineStatus",
+    "useMediaQuery",
+    "useClipboard",
+    "useEventListener",
+    "usePrevious"
   ],
   "license": "MIT",
   "type": "module",

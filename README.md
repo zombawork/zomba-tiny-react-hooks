@@ -14,6 +14,10 @@ npm install zomba-tiny-react-hooks
 | [`useDebounce`](#usedebounce) | Debounce a value |
 | [`useDebouncedCallback`](#usedebouncedcallback) | Debounce a function, with `cancel` and `flush` |
 | [`useOnlineStatus`](#useonlinestatus) | Reactive `navigator.onLine` |
+| [`useMediaQuery`](#usemediaquery) | Reactive CSS media query |
+| [`useClipboard`](#useclipboard) | Copy text with a self-resetting `copied` flag |
+| [`useEventListener`](#useeventlistener) | Typed listener with a stable handler |
+| [`usePrevious`](#useprevious) | Value from the previous render |
 
 ## useLocalStorage
 
@@ -57,6 +61,50 @@ return isOnline ? null : <Banner>You are offline</Banner>;
 ```
 
 Built on `useSyncExternalStore`. Returns `true` on the server.
+
+## useMediaQuery
+
+```tsx
+const isDesktop = useMediaQuery('(min-width: 768px)');
+const isDark = useMediaQuery('(prefers-color-scheme: dark)', false);
+```
+
+- Second argument is the SSR / fallback value (default `false`)
+- Built on `useSyncExternalStore`
+
+## useClipboard
+
+```tsx
+const { copy, copied, error } = useClipboard({ timeout: 2000 });
+
+<button onClick={() => copy('npm i zomba-tiny-react-hooks')}>
+  {copied ? 'Copied!' : 'Copy'}
+</button>
+```
+
+- `copy()` resolves `true` or `false`, and never throws
+- `error` is set when copying fails or the Clipboard API is unsupported
+- `reset()` clears `copied` and `error`
+
+## useEventListener
+
+```tsx
+useEventListener('keydown', (e) => e.key === 'Escape' && close());          // window
+useEventListener('click', onClick, buttonRef);                              // ref or element
+useEventListener('scroll', onScroll, undefined, { passive: true });         // options
+```
+
+- Event types are inferred from the target
+- Handler can change every render without re-subscribing
+- `null` target is ignored (handy for refs that aren't mounted yet)
+
+## usePrevious
+
+```tsx
+const prevCount = usePrevious(count);
+```
+
+Returns `undefined` on the first render.
 
 ## Development
 
