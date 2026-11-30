@@ -1,9 +1,17 @@
 {
   "name": "zomba-tiny-react-hooks",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Tiny, SSR-safe, tree-shakeable React hooks. Zero dependencies.",
   "author": "Zomba Work",
-  "keywords": ["react", "hooks", "typescript", "ssr", "useLocalStorage", "useDebounce", "useOnlineStatus"],
+  "keywords": [
+    "react",
+    "hooks",
+    "typescript",
+    "ssr",
+    "useLocalStorage",
+    "useDebounce",
+    "useOnlineStatus"
+  ],
   "license": "MIT",
   "type": "module",
   "sideEffects": false,
@@ -12,12 +20,20 @@
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
-      "import": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
-      "require": { "types": "./dist/index.d.cts", "default": "./dist/index.cjs" }
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
     },
     "./package.json": "./package.json"
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "tsup",
     "dev": "tsup --watch",
